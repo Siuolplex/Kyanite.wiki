@@ -1,6 +1,6 @@
 # Kykinite Armor and Gear
 
-Kykinite Armor/Gear are the base items that are modified by ascension kykinite. They are in between Iron and Diamond and offer no secondary stat increases. Kykinite Gear is not currently in the mod, and is planned for 2.0.0, so it is currently undocumented within the wiki.
+Kykinite Armor/Gear are the base items that are modified by ascension kykinite. They are in between Iron and Diamond and offer no secondary stat increases. Kykinite Gear is not currently in the mod, and is planned for 1.3.0, so it is currently undocumented within the wiki.
 
 ## Obtaining
 ### Crafting
