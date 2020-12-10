@@ -6,7 +6,7 @@ Diamond Kykinite Armor is an augmentation of Kykinite. It is a simple tier boost
 Diamond Kykinite Armor is made by using Diamond Ascension Kykinite on a piece of regular Kykinite Armor. 
 
 ## Repairing
- ### Kykinite Armor can be repaired in either a grindstone or an anvil. Kykinite Armor's material for repair is base Kykinite.
+  Kykinite Armor can be repaired in either a grindstone or an anvil. Kykinite Armor's material for repair is base Kykinite.
 
 ## Stats
  ### Diamond Kykinite Armor
@@ -18,3 +18,6 @@ Diamond Kykinite Armor is made by using Diamond Ascension Kykinite on a piece of
 ## Uses
  ### Upgrading
 Diamond Kykinite Armor can be upgraded in the Smithing Table with Netherite Ascension Kykinite.
+
+## Trivia
+ * Diamond Kykinite is one of the two sets that can be augmented further. The other is Quartz Kykinite
