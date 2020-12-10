@@ -6,7 +6,7 @@ Golden Kykinite Armor is an augmentation of Kykinite Armor. It increases Max Hea
 Golden Kykinite Armor is made by using Golden Ascension Kykinite on a piece of regular Kykinite Armor. 
 
 ## Repairing
- ### Golden Kykinite Armor can be repaired in either a grindstone or an anvil. Golden Kykinite Armor's material for repair is base Kykinite.
+ Golden Kykinite Armor can be repaired in either a grindstone or an anvil. Golden Kykinite Armor's material for repair is base Kykinite.
 
 ## Stats
  ### Golden Kykinite Armor
